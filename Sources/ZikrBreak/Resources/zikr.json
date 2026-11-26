@@ -1,0 +1,152 @@
+[
+ {
+  "id": "subhanallah-bihamdihi-100",
+  "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ",
+  "transliteration": "Subhan Allāhi wa biḥamdih",
+  "englishMeaning": "Glory be to Allah, and praise be to Him.",
+  "banglaMeaning": "আল্লাহ পবিত্র, এবং সকল প্রশংসা তাঁরই।",
+  "targetCount": 100,
+  "source": {
+   "collection": "Sahih al-Bukhari",
+   "reference": "Hadith 6405",
+   "url": "https://sunnah.com/bukhari:6405",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "two-words-beloved",
+  "arabic": "سُبْحَانَ اللَّهِ وَبِحَمْدِهِ، سُبْحَانَ اللَّهِ الْعَظِيمِ",
+  "transliteration": "Subhan Allāhi wa biḥamdih, Subhan Allāhil-ʿAẓīm",
+  "englishMeaning": "Glory be to Allah and praise be to Him; glory be to Allah, the Magnificent.",
+  "banglaMeaning": "আল্লাহ পবিত্র ও তাঁর প্রশংসা; আল্লাহ মহান, তিনি পবিত্র।",
+  "targetCount": null,
+  "source": {
+   "collection": "Sahih al-Bukhari",
+   "reference": "Hadith 6682",
+   "url": "https://sunnah.com/bukhari:6682",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "four-phrases",
+  "arabic": "سُبْحَانَ اللَّهِ، وَالْحَمْدُ لِلَّهِ، وَلَا إِلَهَ إِلَّا اللَّهُ، وَاللَّهُ أَكْبَرُ",
+  "transliteration": "Subhan Allāh, wal-ḥamdu lillāh, wa lā ilāha illallāh, wallāhu akbar",
+  "englishMeaning": "Glory be to Allah; all praise is for Allah; there is no god but Allah; Allah is the Greatest.",
+  "banglaMeaning": "আল্লাহ পবিত্র; সকল প্রশংসা আল্লাহর; আল্লাহ ছাড়া কোনো ইলাহ নেই; আল্লাহ সর্বশ্রেষ্ঠ।",
+  "targetCount": null,
+  "source": {
+   "collection": "Sahih Muslim",
+   "reference": "Hadith 2137a",
+   "url": "https://sunnah.com/muslim:2137a",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "tahlil-wahdahu-100",
+  "arabic": "لَا إِلَهَ إِلَّا اللَّهُ وَحْدَهُ لَا شَرِيكَ لَهُ، لَهُ الْمُلْكُ وَلَهُ الْحَمْدُ، وَهُوَ عَلَى كُلِّ شَيْءٍ قَدِيرٌ",
+  "transliteration": "Lā ilāha illallāhu waḥdahu lā sharīka lah, lahu-l-mulku wa lahu-l-ḥamd, wa huwa ʿalā kulli shayʾin qadīr",
+  "englishMeaning": "There is no god but Allah, alone, without partner. His is the dominion and His is the praise, and He has power over all things.",
+  "banglaMeaning": "আল্লাহ ছাড়া কোনো ইলাহ নেই, তিনি একক, তাঁর কোনো শরিক নেই; রাজত্ব ও সকল প্রশংসা তাঁরই; তিনি সর্ববিষয়ে ক্ষমতাবান।",
+  "targetCount": 100,
+  "source": {
+   "collection": "Sahih al-Bukhari",
+   "reference": "Hadith 6403",
+   "url": "https://sunnah.com/bukhari:6403",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "astaghfirullah-100",
+  "arabic": "أَسْتَغْفِرُ اللَّهَ",
+  "transliteration": "Astaghfirullāh",
+  "englishMeaning": "I seek Allah's forgiveness.",
+  "banglaMeaning": "আমি আল্লাহর কাছে ক্ষমা প্রার্থনা করি।",
+  "targetCount": 100,
+  "source": {
+   "collection": "Sahih al-Bukhari",
+   "reference": "Hadith 6307",
+   "url": "https://sunnah.com/bukhari:6307",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "alhamdulillah",
+  "arabic": "الْحَمْدُ لِلَّهِ",
+  "transliteration": "Al-ḥamdu lillāh",
+  "englishMeaning": "All praise is for Allah.",
+  "banglaMeaning": "সকল প্রশংসা আল্লাহর।",
+  "targetCount": null,
+  "source": {
+   "collection": "Sahih Muslim",
+   "reference": "Hadith 223",
+   "url": "https://sunnah.com/muslim:223",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "la-hawla",
+  "arabic": "لَا حَوْلَ وَلَا قُوَّةَ إِلَّا بِاللَّهِ",
+  "transliteration": "Lā ḥawla wa lā quwwata illā billāh",
+  "englishMeaning": "There is no might nor power except with Allah.",
+  "banglaMeaning": "আল্লাহর সাহায্য ছাড়া কোনো শক্তি ও সামর্থ্য নেই।",
+  "targetCount": null,
+  "source": {
+   "collection": "Sahih al-Bukhari",
+   "reference": "Hadith 6384",
+   "url": "https://sunnah.com/bukhari:6384",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "subhanallah-100",
+  "arabic": "سُبْحَانَ اللَّهِ",
+  "transliteration": "Subhan Allāh",
+  "englishMeaning": "Glory be to Allah.",
+  "banglaMeaning": "আল্লাহ পবিত্র।",
+  "targetCount": 100,
+  "source": {
+   "collection": "Sahih Muslim",
+   "reference": "Hadith 2698",
+   "url": "https://sunnah.com/muslim:2698",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ },
+ {
+  "id": "la-ilaha-illallah",
+  "arabic": "لَا إِلَهَ إِلَّا اللَّهُ",
+  "transliteration": "Lā ilāha illallāh",
+  "englishMeaning": "There is no god but Allah.",
+  "banglaMeaning": "আল্লাহ ছাড়া কোনো ইলাহ নেই।",
+  "targetCount": null,
+  "source": {
+   "collection": "Jami' at-Tirmidhi",
+   "reference": "Hadith 3383",
+   "url": "https://sunnah.com/tirmidhi:3383",
+   "grade": "Hasan",
+   "attribution": null
+  }
+ },
+ {
+  "id": "allahu-akbar",
+  "arabic": "اللَّهُ أَكْبَرُ",
+  "transliteration": "Allāhu akbar",
+  "englishMeaning": "Allah is the Greatest.",
+  "banglaMeaning": "আল্লাহ সর্বশ্রেষ্ঠ।",
+  "targetCount": null,
+  "source": {
+   "collection": "Sahih Muslim",
+   "reference": "Hadith 2137a",
+   "url": "https://sunnah.com/muslim:2137a",
+   "grade": "Sahih",
+   "attribution": null
+  }
+ }
+]
